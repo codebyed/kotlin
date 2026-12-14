@@ -1,44 +1,44 @@
-# Changelog
+# CHANGELOG.md
 
-All notable changes to this project will be documented in this file.
+Todas as mudanças notáveis deste projeto serão documentadas neste arquivo.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+O formato baseia-se no [Manter um Changelog](https://keepachangelog.com/pt-br/1.0.0),
+e este projeto segue o [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.0] - 2026-12-14
+## [0.1.0] - 14/12/2026
 
-### Added
-- **AGENTS.md** — Created agent instruction file in Portuguese with project structure, how to run Kotlin code, entry points, conventions, and warnings about what agents should avoid
-- **.gitignore** — Added to ignore AGENTS.md, preventing it from being committed to the repository
-- **Push** — Changes pushed to remote repository at `https://github.com/codebyed/kotlin.git`
+### Adicionado
+- **AGENTS.md** — Criado arquivo de instruções para agente em português com estrutura do projeto, como executar código Kotlin, pontos de entrada, convenções e avisos sobre o que agentes devem evitar
+- **.gitignore** — Adicionado para ignorar o AGENTS.md, impedindo que seja commitado no repositório
+- **Push** — Alterações enviadas para o repositório remoto em `https://github.com/codebyed/kotlin.git`
 
-### Changed
+### Alterado
 - N/A
 
-### Deprecated
+### Depreciado
 - N/A
 
-### Removed
+### Removido
 - N/A
 
-### Fixed
+### Corrigido
 - N/A
 
-## [Unreleased]
+## [Não Lançado]
 
-### Added
-- **AGENTS.md** — Created agent instruction file in Portuguese with project structure, how to run Kotlin code, entry points, conventions, and warnings about what agents should avoid
-- **.gitignore** — Added to ignore AGENTS.md, preventing it from being committed to the repository
-- **Push** — Changes pushed to remote repository at `https://github.com/codebyed/kotlin.git`
+### Adicionado
+- **AGENTS.md** — Criado arquivo de instruções para agente em português com estrutura do projeto, como executar código Kotlin, pontos de entrada, convenções e avisos sobre o que agentes devem evitar
+- **.gitignore** — Adicionado para ignorar o AGENTS.md, impedindo que seja commitado no repositório
+- **Push** — Alterações enviadas para o repositório remoto em `https://github.com/codebyed/kotlin.git`
 
-### Changed
+### Alterado
 - N/A
 
-### Deprecated
+### Depreciado
 - N/A
 
-### Removed
+### Removido
 - N/A
 
-### Fixed
+### Corrigido
 - N/A
