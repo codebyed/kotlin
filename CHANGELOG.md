@@ -24,12 +24,27 @@ e este projeto segue o [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.
 ### Corrigido
 - N/A
 
+## [0.1.1] - 14/12/2026 (Pós-remoção)
+
+### Adicionado
+- N/A
+
+### Alterado
+- **AGENTS.md** — Removido do rastreamento Git (`git rm --cached`) para manter como instrução local apenas para agentes. O arquivo continuaexistente na pasta do projeto, mas não será versionado nem compartilhado no Git.
+
+### Depreciado
+- N/A
+
+### Removido
+- N/A
+
+### Corrigido
+- N/A
+
 ## [Não Lançado]
 
 ### Adicionado
-- **AGENTS.md** — Criado arquivo de instruções para agente em português com estrutura do projeto, como executar código Kotlin, pontos de entrada, convenções e avisos sobre o que agentes devem evitar
-- **.gitignore** — Adicionado para ignorar o AGENTS.md, impedindo que seja commitado no repositório
-- **Push** — Alterações enviadas para o repositório remoto em `https://github.com/codebyed/kotlin.git`
+- N/A
 
 ### Alterado
 - N/A
