@@ -41,6 +41,27 @@ e este projeto segue o [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.
 ### Corrigido
 - N/A
 
+## [0.2.0] - 15/12/2026
+
+### Adicionado
+- **Desafio POO — Banco Digital** — Novo diretório `PrimeirosPassos/src/poo/` com os quatro níveis do desafio de programação orientada a objetos:
+  - `nivel_1_classes_e_objetos/desafio.kt` — classes `Cliente` e `Conta` com o método `exibir_extrato()` e teste com dois clientes
+  - `nivel_2_encapsulamento/desafio.kt` — saldo privado com getter, `depositar()` e `sacar()` validando regras de negócio com exceções (`require`)
+  - `nivel_3_heranca/desafio.kt` — `ContaCorrente` com cheque especial e `ContaPoupanca` com `render_juros(taxa)`, ambas herdando de `Conta` e sobrescrevendo `sacar()`
+  - `nivel_4_polimorfismo/desafio.kt` — classe `Transacao`, histórico de transações por conta, classe `Banco` (`abrir_conta`, `buscar_conta`, `transferir`) e lista mista de contas exercitando polimorfismo
+
+### Alterado
+- N/A
+
+### Depreciado
+- N/A
+
+### Removido
+- N/A
+
+### Corrigido
+- N/A
+
 ## [Não Lançado]
 
 ### Adicionado
