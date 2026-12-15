@@ -12,5 +12,3 @@ Os desafios de **Programação Orientada a Objetos (POO)** estão em [`Primeiros
 | 2 | Encapsulamento e regras de negócio | [`desafio.kt`](PrimeirosPassos/src/poo/nivel_2_encapsulamento/desafio.kt) |
 | 3 | Herança | [`desafio.kt`](PrimeirosPassos/src/poo/nivel_3_heranca/desafio.kt) |
 | 4 | Polimorfismo, composição e histórico | [`desafio.kt`](PrimeirosPassos/src/poo/nivel_4_polimorfismo/desafio.kt) |
-
-Há também um exemplo de herança e polimorfismo com Digimons em [`aula_04/src/poo/digimon.kt`](aula_04/src/poo/digimon.kt).
